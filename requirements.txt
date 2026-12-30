@@ -1,0 +1,13 @@
+# Core engine
+numpy==2.5.5
+
+# Testing and benchmarking
+pytest==9.2.0
+h5py==3.16.0
+matplotlib==3.11.2
+
+# Semantic search and interactive application
+torch==2.16.0
+transformers==5.27.1
+sentence-transformers==6.3.0
+streamlit==1.69.0

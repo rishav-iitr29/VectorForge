@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# System and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Datasets and generated indexes
+/data/
+*.hdf5
+*.npz
+*.npy
+
+# Preserve raw benchmark measurements
+!/results/**/*.npz
+!/results/**/*.npy
+
+# Superseded experiments
+/results/comparison_original/
+/results/pilot_*
+/results/ivf_pilot.csv

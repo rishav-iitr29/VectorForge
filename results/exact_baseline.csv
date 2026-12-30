@@ -1,0 +1,4 @@
+algorithm,dataset_size,dimension,metric,dtype,seed,query_count,repeats,warmup,k,nlist,nprobe,training_size,recall_at_10,mean_latency_ms,p95_latency_ms,build_time_s,memory_bytes,mean_candidates,speedup
+exact,1000,128,euclidean,float32,42,200,3,10,10,,,0,1.0,0.15774808702796386,0.25973127485485725,0.007309209002414718,520000,1000,1.0
+exact,10000,128,euclidean,float32,42,200,3,10,10,,,0,1.0,0.7063744743936695,0.9021815931191662,0.0016159160004463047,5200000,10000,1.0
+exact,100000,128,euclidean,float32,42,200,3,10,10,,,0,1.0,7.10214715184217,7.5942874944303185,0.023534584004664794,52000000,100000,1.0
